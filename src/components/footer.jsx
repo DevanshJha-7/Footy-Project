@@ -1,13 +1,13 @@
 import { motion } from 'framer-motion'
-import { Link } from 'react-router-dom'
+import { Link, useNavigate } from 'react-router-dom'
 
 const footerLinks = {
   product: [
-    { label: 'Create XI', href: '#' },
-    { label: 'Community', href: '#' },
-    { label: 'Leaderboards', href: '#' },
-    { label: 'Clubs', href: '#' },
-    { label: 'Predictions', href: '#' },
+    { label: 'Create XI', href: '/build-xi' },
+    { label: 'Community', href: '/explore' },
+    { label: 'Leaderboards', href: '/leaderboards' },
+    { label: 'Clubs', href: '/clubs' },
+    { label: 'Predictions', href: '/matches' },
   ],
   company: [
     { label: 'About', href: '#' },
@@ -36,6 +36,8 @@ const socialLinks = [
 ]
 
 export function Footer() {
+  const navigate = useNavigate()
+
   return (
     <footer className="bg-card border-t border-border">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -56,14 +58,16 @@ export function Footer() {
             <motion.button
               whileHover={{ scale: 1.02 }}
               whileTap={{ scale: 0.98 }}
-              className="inline-flex items-center justify-center px-8 py-4 bg-foreground text-background rounded-2xl font-semibold text-lg shadow-lg shadow-foreground/20 hover:bg-foreground/90 transition-colors"
+              onClick={() => navigate('/signup')}
+              className="inline-flex items-center justify-center px-8 py-4 bg-foreground text-background rounded-2xl font-semibold text-lg shadow-lg shadow-foreground/20 hover:bg-foreground/90 transition-colors cursor-pointer"
             >
               Get Started Free
             </motion.button>
             <motion.button
               whileHover={{ scale: 1.02 }}
               whileTap={{ scale: 0.98 }}
-              className="inline-flex items-center justify-center px-8 py-4 bg-muted text-foreground rounded-2xl font-semibold text-lg hover:bg-muted/80 transition-colors"
+              onClick={() => navigate('/build-xi')}
+              className="inline-flex items-center justify-center px-8 py-4 bg-muted text-foreground rounded-2xl font-semibold text-lg hover:bg-muted/80 transition-colors cursor-pointer"
             >
               Learn More
             </motion.button>
@@ -103,9 +107,9 @@ export function Footer() {
             <ul className="space-y-3">
               {footerLinks.product.map((link) => (
                 <li key={link.label}>
-                  <a href={link.href} className="text-sm text-muted-foreground hover:text-foreground transition-colors">
+                  <Link to={link.href} className="text-sm text-muted-foreground hover:text-foreground transition-colors">
                     {link.label}
-                  </a>
+                  </Link>
                 </li>
               ))}
             </ul>
@@ -117,9 +121,9 @@ export function Footer() {
             <ul className="space-y-3">
               {footerLinks.company.map((link) => (
                 <li key={link.label}>
-                  <a href={link.href} className="text-sm text-muted-foreground hover:text-foreground transition-colors">
+                  <Link to={link.href} className="text-sm text-muted-foreground hover:text-foreground transition-colors">
                     {link.label}
-                  </a>
+                  </Link>
                 </li>
               ))}
             </ul>
@@ -131,9 +135,9 @@ export function Footer() {
             <ul className="space-y-3">
               {footerLinks.support.map((link) => (
                 <li key={link.label}>
-                  <a href={link.href} className="text-sm text-muted-foreground hover:text-foreground transition-colors">
+                  <Link to={link.href} className="text-sm text-muted-foreground hover:text-foreground transition-colors">
                     {link.label}
-                  </a>
+                  </Link>
                 </li>
               ))}
             </ul>
@@ -145,9 +149,9 @@ export function Footer() {
             <ul className="space-y-3">
               {footerLinks.legal.map((link) => (
                 <li key={link.label}>
-                  <a href={link.href} className="text-sm text-muted-foreground hover:text-foreground transition-colors">
+                  <Link to={link.href} className="text-sm text-muted-foreground hover:text-foreground transition-colors">
                     {link.label}
-                  </a>
+                  </Link>
                 </li>
               ))}
             </ul>

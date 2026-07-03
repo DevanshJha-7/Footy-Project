@@ -17,9 +17,9 @@ export function Navbar() {
 
   const navLinks = [
     { href: '/', label: 'Home' },
-    { href: '/#create', label: 'Create XI' },
-    { href: '/#community', label: 'Community' },
-    { href: '/#leaderboards', label: 'Leaderboards' },
+    { href: '/build-xi', label: 'Create XI' },
+    { href: '/explore', label: 'Community' },
+    { href: '/leaderboards', label: 'Leaderboards' },
   ]
 
   return (

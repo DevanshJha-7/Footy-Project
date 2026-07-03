@@ -110,7 +110,7 @@ export default function Signup() {
     setIsLoading(false)
 
     // Navigate to home or onboarding
-    navigate('/')
+    navigate('/dashboard')
   }
 
   const handleSocialSignup = (provider) => {

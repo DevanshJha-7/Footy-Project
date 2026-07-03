@@ -64,7 +64,7 @@ export default function Login() {
     setIsLoading(false)
     
     // Navigate to home or dashboard
-    navigate('/')
+    navigate('/dashboard')
   }
 
   const handleSocialLogin = (provider) => {

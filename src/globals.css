@@ -19,12 +19,15 @@
   --color-chart-3: var(--chart-3);
   --color-chart-2: var(--chart-2);
   --color-chart-1: var(--chart-1);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-accent: var(--accent);
+  --color-accent-secondary: var(--accent-secondary);
+  --color-accent-gradient-start: var(--accent-gradient-start);
+  --color-accent-gradient-end: var(--accent-gradient-end);
   --color-ring: var(--ring);
   --color-input: var(--input);
   --color-border: var(--border);
   --color-destructive: var(--destructive);
-  --color-accent-foreground: var(--accent-foreground);
-  --color-accent: var(--accent);
   --color-muted-foreground: var(--muted-foreground);
   --color-muted: var(--muted);
   --color-secondary-foreground: var(--secondary-foreground);
@@ -46,6 +49,13 @@
   --radius-4xl: calc(var(--radius) * 2.6);
 }
 
+/* Theme accent transitions */
+*, *::before, *::after {
+  transition-property: color, background-color, border-color, text-decoration-color, fill, stroke, box-shadow;
+  transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+  transition-duration: 300ms;
+}
+
 :root {
   --background: #F7F7F5;
   --foreground: #1a1a1a;
@@ -59,12 +69,15 @@
   --secondary-foreground: #1a1a1a;
   --muted: #f0f0ee;
   --muted-foreground: #737373;
-  --accent: #75b8e7;
-  --accent-foreground: #1a1a1a;
+  --accent: #3B82F6;
+  --accent-secondary: #60A5FA;
+  --accent-gradient-start: #3B82F6;
+  --accent-gradient-end: #06B6D4;
+  --accent-foreground: #ffffff;
   --destructive: #ef4444;
   --border: #e5e5e3;
   --input: #e5e5e3;
-  --ring: #75b8e7;
+  --ring: #3B82F6;
   --chart-1: #75b8e7;
   --chart-2: #1a1a1a;
   --chart-3: #f0f0ee;
@@ -109,4 +122,18 @@
 
 ::-webkit-scrollbar-thumb:hover {
   background: var(--foreground);
+}
+
+/* Hide scrollbar for carousels & pill rows */
+.hide-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+.hide-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+/* Smooth transitions globally */
+* {
+  -webkit-tap-highlight-color: transparent;
 }
