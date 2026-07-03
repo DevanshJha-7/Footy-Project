@@ -3,6 +3,51 @@
 
 export const clubs = [
   {
+    id: 'manchester-united',
+    name: 'Manchester United',
+    shortName: 'MUN',
+    fullName: 'Manchester United Football Club',
+    league: 'Premier League',
+    country: 'England',
+    founded: 1878,
+    color: '#DA291C',
+    secondaryColor: '#FBE122',
+    manager: 'Rúben Amorim',
+    stadium: 'Old Trafford',
+    stadiumCapacity: 74310,
+    description: 'One of the most widely supported football clubs in the world, Manchester United has a historic legacy including 20 English League titles and 3 European Cups.',
+    trophies: {
+      championsLeague: 3,
+      leagueTitles: 20,
+      domesticCups: 12,
+    },
+    currentSeason: {
+      position: 1,
+      played: 29,
+      won: 23,
+      drawn: 5,
+      lost: 1,
+      gf: 76,
+      ga: 22,
+      points: 74,
+      form: ['W', 'W', 'W', 'W', 'W'],
+    },
+    squad: ['bruno-fernandes', 'rashford', 'garnacho', 'hojlund', 'casemiro', 'mainoo', 'martinez', 'onana', 'dalot', 'shaw', 'de-ligt'],
+    recentResults: [
+      { opponent: 'Liverpool', score: '2-1', result: 'W', date: '2026-03-24', competition: 'Premier League' },
+      { opponent: 'Man City', score: '3-2', result: 'W', date: '2026-03-15', competition: 'Premier League' },
+    ],
+    fixtures: [
+      { opponent: 'Dortmund', date: '2026-04-08', competition: 'UCL', venue: 'Home' },
+      { opponent: 'Chelsea', date: '2026-04-12', competition: 'Premier League', venue: 'Away' },
+    ],
+    trophiesList: [
+      { name: 'Premier League', count: 20, years: [1993, 1994, 1996, 1997, 1999, 2000, 2001, 2003, 2007, 2008, 2009, 2011, 2013] },
+      { name: 'UEFA Champions League', count: 3, years: [1968, 1999, 2008] },
+    ],
+    stats: { goalsFor: 76, goalsAgainst: 22, cleanSheets: 14, biggestWin: '5-0 vs Everton', avgPossession: 58.2 },
+  },
+  {
     id: 'real-madrid',
     name: 'Real Madrid',
     shortName: 'RMA',
@@ -104,7 +149,7 @@ export const clubs = [
     description: 'Under Pep Guardiola, Manchester City have become the dominant force in English football, renowned for their possession-based, high-octane attacking play.',
     trophies: { championsLeague: 1, leagueTitles: 10, domesticCups: 12 },
     currentSeason: {
-      position: 2, played: 29, won: 19, drawn: 5, lost: 5, gf: 66, ga: 38, points: 62,
+      position: 3, played: 29, won: 19, drawn: 5, lost: 5, gf: 66, ga: 38, points: 62,
       form: ['W', 'W', 'L', 'W', 'D'],
     },
     squad: ['haaland', 'de-bruyne', 'silva', 'rodri', 'ederson', 'dias', 'grealish', 'foden', 'stones', 'gvardiol', 'doku'],
@@ -137,7 +182,7 @@ export const clubs = [
     description: 'Liverpool FC, one of England\'s most successful clubs, is famous for its passionate fanbase and legendary European pedigree with six Champions League titles.',
     trophies: { championsLeague: 6, leagueTitles: 20, domesticCups: 16 },
     currentSeason: {
-      position: 1, played: 29, won: 22, drawn: 4, lost: 3, gf: 74, ga: 30, points: 70,
+      position: 2, played: 29, won: 22, drawn: 4, lost: 3, gf: 74, ga: 30, points: 70,
       form: ['W', 'W', 'W', 'D', 'W'],
     },
     squad: ['salah', 'nunez', 'szoboszlai', 'van-dijk', 'alisson', 'trent', 'robertson', 'mac-allister', 'diaz', 'gakpo', 'jones'],
@@ -169,7 +214,7 @@ export const clubs = [
     description: 'Arsenal FC, the Gunners, are one of England\'s most historic clubs. Under Arteta, they\'ve become Premier League title contenders with an exciting young squad.',
     trophies: { championsLeague: 0, leagueTitles: 13, domesticCups: 21 },
     currentSeason: {
-      position: 3, played: 29, won: 19, drawn: 4, lost: 6, gf: 64, ga: 35, points: 61,
+      position: 4, played: 29, won: 19, drawn: 4, lost: 6, gf: 64, ga: 35, points: 61,
       form: ['L', 'W', 'W', 'W', 'D'],
     },
     squad: ['saka', 'martinelli', 'odegaard', 'rice', 'raya', 'gabriel', 'white', 'saliba', 'havertz', 'zinchenko', 'jesus'],

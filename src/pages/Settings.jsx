@@ -78,7 +78,7 @@ export default function Settings() {
   const { currentTheme, setTheme, themes } = useTheme()
   const [activeTab, setActiveTab] = useState('appearance')
   const [notifications, setNotifications] = useState({ matches: true, transfers: true, leaderboard: false, weekly: true })
-  const [selectedClub, setSelectedClub] = useState('liverpool')
+  const [selectedClub, setSelectedClub] = useState('manchester-united')
   const [accentColor, setAccentColor] = useState('#75b8e7')
   const [editingField, setEditingField] = useState(null)
   const [accountData, setAccountData] = useState({ name: 'Football Fan', username: 'footy_fan', email: 'fan@footy.app' })

@@ -15,16 +15,16 @@ export const goldenBoot = [
 ]
 
 export const topAssists = [
-  { rank: 1, name: 'Mohamed Salah', club: 'Liverpool', clubColor: '#C8102E', nationality: '🇪🇬', assists: 18, apps: 28, position: 'RW', rating: 91, playerId: 'salah' },
-  { rank: 2, name: 'Kevin De Bruyne', club: 'Manchester City', clubColor: '#6CABDD', nationality: '🇧🇪', assists: 16, apps: 22, position: 'CM', rating: 91, playerId: 'de-bruyne' },
-  { rank: 3, name: 'Bukayo Saka', club: 'Arsenal', clubColor: '#EF0107', nationality: '🏴󠁧󠁢󠁥󠁮󠁧󠁿', assists: 14, apps: 28, position: 'RW', rating: 89, playerId: 'saka' },
-  { rank: 4, name: 'Vinicius Jr.', club: 'Real Madrid', clubColor: '#FEBE10', nationality: '🇧🇷', assists: 13, apps: 26, position: 'LW', rating: 91, playerId: 'vinicius-jr' },
-  { rank: 5, name: 'Trent Alexander-Arnold', club: 'Liverpool', clubColor: '#C8102E', nationality: '🏴󠁧󠁢󠁥󠁮󠁧󠁿', assists: 12, apps: 27, position: 'RB', rating: 88, playerId: 'trent' },
-  { rank: 6, name: 'Lamine Yamal', club: 'Barcelona', clubColor: '#A50044', nationality: '🇪🇸', assists: 12, apps: 28, position: 'RW', rating: 87, playerId: 'yamal' },
-  { rank: 7, name: 'Phil Foden', club: 'Manchester City', clubColor: '#6CABDD', nationality: '🏴󠁧󠁢󠁥󠁮󠁧󠁿', assists: 11, apps: 27, position: 'CM', rating: 88, playerId: 'foden' },
-  { rank: 8, name: 'Cole Palmer', club: 'Chelsea', clubColor: '#034694', nationality: '🏴󠁧󠁢󠁥󠁮󠁧󠁿', assists: 11, apps: 28, position: 'CAM', rating: 88, playerId: 'palmer' },
-  { rank: 9, name: 'Jude Bellingham', club: 'Real Madrid', clubColor: '#FEBE10', nationality: '🏴󠁧󠁢󠁥󠁮󠁧󠁿', assists: 10, apps: 25, position: 'CM', rating: 91, playerId: 'bellingham' },
-  { rank: 10, name: 'Rodrygo', club: 'Real Madrid', clubColor: '#FEBE10', nationality: '🇧🇷', assists: 9, apps: 27, position: 'RW', rating: 85, playerId: 'rodrygo' },
+  { rank: 1, name: 'Bruno Fernandes', club: 'Manchester United', clubColor: '#DA291C', nationality: '🇵🇹', assists: 20, apps: 29, position: 'CAM', rating: 89, playerId: 'bruno-fernandes' },
+  { rank: 2, name: 'Mohamed Salah', club: 'Liverpool', clubColor: '#C8102E', nationality: '🇪🇬', assists: 18, apps: 28, position: 'RW', rating: 91, playerId: 'salah' },
+  { rank: 3, name: 'Kevin De Bruyne', club: 'Manchester City', clubColor: '#6CABDD', nationality: '🇧🇪', assists: 16, apps: 22, position: 'CM', rating: 91, playerId: 'de-bruyne' },
+  { rank: 4, name: 'Bukayo Saka', club: 'Arsenal', clubColor: '#EF0107', nationality: '🏴󠁧󠁢󠁥󠁮󠁧󠁿', assists: 14, apps: 28, position: 'RW', rating: 89, playerId: 'saka' },
+  { rank: 5, name: 'Vinicius Jr.', club: 'Real Madrid', clubColor: '#FEBE10', nationality: '🇧🇷', assists: 13, apps: 26, position: 'LW', rating: 91, playerId: 'vinicius-jr' },
+  { rank: 6, name: 'Trent Alexander-Arnold', club: 'Liverpool', clubColor: '#C8102E', nationality: '🏴󠁧󠁢󠁥󠁮󠁧󠁿', assists: 12, apps: 27, position: 'RB', rating: 88, playerId: 'trent' },
+  { rank: 7, name: 'Lamine Yamal', club: 'Barcelona', clubColor: '#A50044', nationality: '🇪🇸', assists: 12, apps: 28, position: 'RW', rating: 87, playerId: 'yamal' },
+  { rank: 8, name: 'Phil Foden', club: 'Manchester City', clubColor: '#6CABDD', nationality: '🏴󠁧󠁢󠁥󠁮󠁧󠁿', assists: 11, apps: 27, position: 'CM', rating: 88, playerId: 'foden' },
+  { rank: 9, name: 'Cole Palmer', club: 'Chelsea', clubColor: '#034694', nationality: '🏴󠁧󠁢󠁥󠁮󠁧󠁿', assists: 11, apps: 28, position: 'CAM', rating: 88, playerId: 'palmer' },
+  { rank: 10, name: 'Jude Bellingham', club: 'Real Madrid', clubColor: '#FEBE10', nationality: '🏴󠁧󠁢󠁥󠁮󠁧󠁿', assists: 10, apps: 25, position: 'CM', rating: 91, playerId: 'bellingham' },
 ]
 
 export const topRated = [

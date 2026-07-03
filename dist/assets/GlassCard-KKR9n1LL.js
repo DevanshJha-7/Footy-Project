@@ -1,1 +1,0 @@
-import{j as s,m as a,a as i}from"./index-CTyr5LBv.js";function t({children:r,className:o,hover:e=!0,...d}){return s.jsx(a.div,{whileHover:e?{y:-2}:void 0,className:i("bg-card rounded-3xl border border-border overflow-hidden",o),...d,children:r})}export{t as G};

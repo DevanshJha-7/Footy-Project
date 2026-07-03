@@ -1,6 +1,16 @@
 import { createContext, useContext, useState, useEffect } from 'react'
 
 export const themes = {
+  'manchester-united': {
+    id: 'manchester-united',
+    name: 'Manchester United',
+    logo: '😈',
+    primary: '#DA291C',
+    secondary: '#FBE122',
+    gradientStart: '#DA291C',
+    gradientEnd: '#800000',
+    text: '#ffffff',
+  },
   default: {
     id: 'default',
     name: 'Default',
@@ -31,16 +41,6 @@ export const themes = {
     gradientEnd: '#A50044',
     text: '#ffffff',
   },
-  'manchester-united': {
-    id: 'manchester-united',
-    name: 'Manchester United',
-    logo: '😈',
-    primary: '#DA291C',
-    secondary: '#FBE122',
-    gradientStart: '#DA291C',
-    gradientEnd: '#800000',
-    text: '#ffffff',
-  },
   'manchester-city': {
     id: 'manchester-city',
     name: 'Manchester City',
@@ -68,7 +68,7 @@ const ThemeContext = createContext()
 export function ThemeProvider({ children }) {
   const [currentTheme, setCurrentTheme] = useState(() => {
     const saved = localStorage.getItem('favorite-club-theme')
-    return themes[saved] ? saved : 'default'
+    return themes[saved] ? saved : 'manchester-united'
   })
 
   useEffect(() => {

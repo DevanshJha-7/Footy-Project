@@ -23,11 +23,11 @@ const headlines = [
 ]
 
 const standings = [
-  { pos: 1, name: 'Liverpool', color: '#C8102E', pts: 70 },
-  { pos: 2, name: 'Man City', color: '#6CABDD', pts: 62 },
-  { pos: 3, name: 'Arsenal', color: '#EF0107', pts: 61 },
-  { pos: 4, name: 'Chelsea', color: '#034694', pts: 53 },
-  { pos: 5, name: 'Tottenham', color: '#132257', pts: 48 },
+  { pos: 1, name: 'Manchester United', color: '#DA291C', pts: 74 },
+  { pos: 2, name: 'Liverpool', color: '#C8102E', pts: 70 },
+  { pos: 3, name: 'Man City', color: '#6CABDD', pts: 62 },
+  { pos: 4, name: 'Arsenal', color: '#EF0107', pts: 61 },
+  { pos: 5, name: 'Chelsea', color: '#034694', pts: 53 },
 ]
 
 const rumours = [
@@ -76,7 +76,7 @@ function ReliabilityColor(r) {
 export default function Dashboard() {
   const liveMatches = getLiveMatches()
   const upcomingMatches = getUpcomingMatches().slice(0, 3)
-  const favouriteClub = clubs.find(c => c.id === 'liverpool')
+  const favouriteClub = clubs.find(c => c.id === 'manchester-united')
   const form = favouriteClub?.currentSeason?.form ?? []
   const formColor = (r) => r === 'W' ? '#22c55e' : r === 'D' ? '#f59e0b' : '#ef4444'
 
@@ -242,7 +242,7 @@ export default function Dashboard() {
                     <div key={i} className="w-6 h-6 rounded-full flex items-center justify-center text-white text-[9px] font-bold" style={{ backgroundColor: formColor(r) }}>{r}</div>
                   ))}
                 </div>
-                <Link to="/clubs/liverpool" className="flex items-center justify-center gap-2 w-full py-2 rounded-xl bg-muted text-sm font-medium hover:bg-muted/80 transition-colors">
+                <Link to={`/clubs/${favouriteClub?.id || 'manchester-united'}`} className="flex items-center justify-center gap-2 w-full py-2 rounded-xl bg-muted text-sm font-medium hover:bg-muted/80 transition-colors">
                   View Club <ArrowRight className="w-3.5 h-3.5" />
                 </Link>
               </div>

@@ -43,7 +43,7 @@ function MiniFormationPreview({ formation }) {
 export default function Profile() {
   const { currentTheme, setTheme, themes } = useTheme()
   const navigate = useNavigate()
-  const favouriteClub = clubs.find(c => c.id === 'liverpool')
+  const favouriteClub = clubs.find(c => c.id === 'manchester-united')
   const recentClubs = clubs.slice(0, 4)
 
   return (
@@ -70,10 +70,12 @@ export default function Profile() {
             <div className="flex items-center gap-1.5 text-sm text-muted-foreground">
               <Calendar className="w-3.5 h-3.5" /> Joined April 2025
             </div>
-            <div className="flex items-center gap-1.5 text-sm">
-              <div className="w-2.5 h-2.5 rounded-full bg-red-500" />
-              <span className="font-medium">Liverpool FC</span>
-            </div>
+            {favouriteClub && (
+              <div className="flex items-center gap-1.5 text-sm">
+                <div className="w-2.5 h-2.5 rounded-full shadow-sm" style={{ backgroundColor: favouriteClub.color }} />
+                <span className="font-medium">{favouriteClub.name}</span>
+              </div>
+            )}
             <button className="ml-auto px-4 py-2 bg-muted hover:bg-muted/80 rounded-xl text-sm font-medium transition-colors flex items-center gap-1.5">
               <Edit2 className="w-3.5 h-3.5" /> Edit Profile
             </button>
